@@ -121,7 +121,7 @@ pkg install termux-api -y
 
 ```bash
 # Clone repository
-git clone https://github.com/AgentSecurityWayo/panda-helper.git
+git clone https://github.com/Bless419/Panda-AI-Helper.git
 cd panda-helper
 
 # Or download directly
